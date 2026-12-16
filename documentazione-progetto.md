@@ -22,3 +22,6 @@ Il repository è organizzato in modo essenziale per facilitare la navigazione:
 ## 4. Strumenti utilizzati
 * **GitHub:** piattaforma web per l'hosting dei file e il controllo versione.
 * **Markdown:** sintassi leggera utilizzata per formattare titoli, elenchi puntati, tabelle e testo in grassetto.
+
+## 5. Aggiornamenti e controllo versione
+In questa fase dell'esercitazione i file del repository sono stati revisionati e aggiornati direttamente tramite l'interfaccia web di GitHub, registrando le modifiche nella cronologia dei commit per mantenere tracciata l'evoluzione del progetto.
